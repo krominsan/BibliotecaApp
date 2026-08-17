@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Biblioteca</string>
+
+    <!-- Opções de ordenação da MainActivity -->
+    <string-array name="opcoes_ordenacao">
+        <item>Ordenar por Título (A-Z)</item>
+        <item>Ordenar por Autor</item>
+        <item>Ordenar por Disponibilidade</item>
+    </string-array>
+
+    <string-array name="opcoes_estado">
+        <item>Todos</item>
+        <item>Disponível</item>
+        <item>Parcialmente Emprestado</item>
+        <item>Totalmente Emprestado</item>
+    </string-array>
+
+    <!-- Moldes para os Adapters -->
+    <string name="formato_leitor">Leitor: %1$s</string>
+    <string name="formato_data_devolucao">Devolução prevista: %1$s</string>
+    <string name="formato_disponibilidade">%1$d/%2$d disponíveis · %3$s</string>
+</resources>
